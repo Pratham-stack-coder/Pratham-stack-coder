@@ -1,44 +1,18 @@
-<div align="center">
+# Pratham Gupta
 
-<!-- HERO — automatically reflects your GitHub profile -->
+**B.Tech Computer Science and AI student at PSIT Kanpur (expected 2028)**  
+Interested in **Applied AI and Python backend engineering**.
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=Pratham-stack-coder&theme=neon" width="100%" alt="Pratham Gupta - Neon GitHub Hero"/>
+## Current portfolio
 
-<br>
+I keep my current professional profile and selected project write-ups here:
 
-<!-- DIVIDER -->
+- [Main GitHub profile](https://github.com/prathamforgelab)
+- [Portfolio](https://prathamforgelab.github.io/Portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/pratham-gupta-ai-engineer)
 
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Pratham-stack-coder&theme=neon" width="100%" alt="Neon Divider"/>
+Selected work includes the [LLM Evaluation Lab](https://github.com/prathamforgelab/LLM-Evaluation-Lab), [Payflow Reconciliation Workbench](https://github.com/prathamforgelab/payflow-reconciliation-lab), and [GreenMind AI](https://github.com/prathamforgelab/GreenMind-AI).
 
-<!-- CURRENT FOCUS -->
+## This account
 
-<img src="https://www.gitskins.com/api/readme-reference/focus?username=Pratham-stack-coder&theme=neon" width="100%" alt="Current Focus"/>
-
-<br>
-
-<!-- DIVIDER -->
-
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Pratham-stack-coder&theme=neon" width="100%" alt="Neon Divider"/>
-
-<!-- PROJECTS — automatically generated from your GitHub repositories -->
-
-<img src="https://www.gitskins.com/api/section/projects?username=Pratham-stack-coder&theme=neon&v=profile-preview-3&mode=dark" width="100%">
-<br>
-
-<!-- CONTRIBUTION HEATMAP — automatically updates with contributions -->
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=Pratham-stack-coder&theme=neon&v=profile-preview-2&mode=dark" width="100%" alt="GitHub Contribution Heatmap"/>
-
-<br>
-
-<!-- ACTIVITY GRAPH — automatically updates with GitHub activity -->
-
-<img src="https://www.gitskins.com/api/readme-reference/activity-graph?username=Pratham-stack-coder&theme=neon" width="100%" alt="GitHub Activity Graph"/>
-
-<br>
-
-<!-- STATS — automatically updates with GitHub statistics -->
-
-<img src="https://www.gitskins.com/api/section/stats?username=Pratham-stack-coder&theme=neon&v=profile-preview-2&mode=dark" width="100%" alt="GitHub Statistics"/>
-
-</div>
+This account keeps earlier experiments, a Python voice-assistant project, and coding-practice repositories. For current project details and internship contact information, use the main profile linked above.
